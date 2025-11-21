@@ -103,15 +103,15 @@ const Dashboard = ({ onLogout }) => {
               <h3 className="text-2xl font-bold text-white mb-4">How to Play?</h3>
               <div className="grid md:grid-cols-3 gap-6 text-gray-300">
                 <div>
-                  <h4 className="font-bold text-purple-400 mb-2">🎮 Aviator</h4>
+                  <h4 className="font-bold text-purple-400 mb-2">Aviator</h4>
                   <p className="text-sm">Watch the multiplier rise and cash out before it crashes. The higher you wait, the more you win!</p>
                 </div>
                 <div>
-                  <h4 className="font-bold text-pink-400 mb-2">🎨 Color Prediction</h4>
+                  <h4 className="font-bold text-pink-400 mb-2">Color Prediction</h4>
                   <p className="text-sm">Choose Red, Green, or Violet. Wait for the round to complete and win based on the result!</p>
                 </div>
                 <div>
-                  <h4 className="font-bold text-cyan-400 mb-2">🏎️ Car Racing</h4>
+                  <h4 className="font-bold text-cyan-400 mb-2">Car Racing</h4>
                   <p className="text-sm">Bet on which car will finish in 1st place. Higher risk positions give better payouts!</p>
                 </div>
               </div>
